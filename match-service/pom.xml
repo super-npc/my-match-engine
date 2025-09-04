@@ -22,6 +22,27 @@
             <groupId>cc.bronya</groupId>
             <artifactId>match-facade</artifactId>
         </dependency>
+
+        <dependency>
+            <groupId>cc.bronya</groupId>
+            <artifactId>bronya-starter-db</artifactId>
+        </dependency>
+
+<!--        <dependency>-->
+<!--            <groupId>com.alibaba.nacos</groupId>-->
+<!--            <artifactId>nacos-client</artifactId>-->
+<!--        </dependency>-->
+
+        <dependency>
+            <groupId>com.lmax</groupId>
+            <artifactId>disruptor</artifactId>
+            <version>4.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-pool2</artifactId>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
 </project>

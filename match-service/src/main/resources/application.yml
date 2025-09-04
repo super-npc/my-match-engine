@@ -1,0 +1,77 @@
+server:
+  port: 9100
+
+project:
+  dashboard: true
+
+#auto-table:
+#  enable: true
+#  mode: none
+
+spring:
+#  batch:
+#    jdbc:
+#      initialize-schema: always # 创建批处理表结构
+  application:
+    name: bronya-demo-one
+  profiles:
+    active: dev
+    include:
+      - rabbit
+      - project
+      - kotime
+  datasource:
+    dynamic:
+      primary: my-mysql #设置默认的数据源或者数据源组,默认值即为master
+      strict: false #严格匹配数据源,默认false. true未匹配到指定数据源时抛异常,false使用默认数据源
+      datasource:
+        my-mysql:
+          driver-class-name: com.mysql.jdbc.Driver
+          url: jdbc:mysql://139.199.207.29:33068/bronya-demo-one?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&zeroLongTimeBehavior=convertToNull&allowPublicKeyRetrieval=true
+          username: root
+          password: RrCkEBbmlyktSXhuELo2Fa4SIA3ktKdA
+        my-mysql2:
+          driver-class-name: com.mysql.jdbc.Driver
+          url: jdbc:mysql://139.199.207.29:33068/bronya-demo-one?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&zeroLongTimeBehavior=convertToNull
+          username: root
+          password: RrCkEBbmlyktSXhuELo2Fa4SIA3ktKdA
+
+#springdoc:
+#  swagger-ui:
+#    path: /swagger-ui.html
+#    tags-sorter: alpha
+#    operations-sorter: alpha
+#  api-docs:
+#    path: /v3/api-docs
+#  group-configs:
+#    - group: 'default'
+#      paths-to-match: '/**'
+#      packages-to-scan: com.xiezhr.knife4jspringboot3demo.controller
+
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
+#  basic:
+#    enable: true
+#    username: xiezhr
+#    password: 123456
+
+#MQTT配置信息
+#MQTT-服务器连接地址，如果有多个，用逗号隔开，如：tcp://127.0.0.1:61613，tcp://192.168.2.133:61613
+mqtt:
+  host: tcp://127.0.0.1:1883
+  #MQTT-连接服务器默认客户端ID
+  device-id: mqtt-server-1
+  username: admin
+  password: abcdefghi
+  #连接超时
+  timeout: 1000
+  #心跳检查时间
+  keepalive: 10
+
+arthas:
+  agent-id: ${spring.application.name}@${random.value}
+  tunnel-server: ws://localhost:7777/ws  # Arthas Tunnel Server 地址
+  telnet-port: 0  # 随机端口
+  http-port: 0    # 随机端口
