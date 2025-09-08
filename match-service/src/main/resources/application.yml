@@ -29,12 +29,12 @@ spring:
           driver-class-name: com.mysql.jdbc.Driver
           url: jdbc:mysql://139.199.207.29:33068/bronya-demo-one?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&zeroLongTimeBehavior=convertToNull&allowPublicKeyRetrieval=true
           username: root
-          password: RrCkEBbmlyktSXhuELo2Fa4SIA3ktKdA
+          password: ENC(Wz7mBbtCZgpc/qWLRC3PUlfrlzUBq3qBnIZ/RRa05F/5p05VQj9pv0HtmLQ0F4UO)
         my-mysql2:
           driver-class-name: com.mysql.jdbc.Driver
           url: jdbc:mysql://139.199.207.29:33068/bronya-demo-one?useUnicode=true&characterEncoding=utf8&allowMultiQueries=true&zeroLongTimeBehavior=convertToNull
           username: root
-          password: RrCkEBbmlyktSXhuELo2Fa4SIA3ktKdA
+          password: ENC(Wz7mBbtCZgpc/qWLRC3PUlfrlzUBq3qBnIZ/RRa05F/5p05VQj9pv0HtmLQ0F4UO)
 
 #springdoc:
 #  swagger-ui:
